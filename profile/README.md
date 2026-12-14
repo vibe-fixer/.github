@@ -9,6 +9,13 @@ VibeFix (vibe-fixer.com) is an AI agent that fixes broken AI-built apps and Shop
 - YouTube: https://www.youtube.com/@Vibe-Fixer
 - LinkedIn: https://www.linkedin.com/company/vibe-fix
 
+## What we fix
+
+- [Broken apps built with Lovable and other AI builders](https://vibe-fixer.com/guides/fix-broken-lovable-app)
+- [Shopify store accessibility, fixed in your theme code](https://vibe-fixer.com/stores)
+- [Free Shopify accessibility checker](https://vibe-fixer.com/tools/shopify-accessibility-checker)
+- [Pricing](https://vibe-fixer.com/pricing)
+
 ## Shopify accessibility guides
 
 - [Free Shopify accessibility checker (homepage)](https://vibe-fixer.com/tools/shopify-accessibility-checker)
